@@ -81,7 +81,7 @@
     "experimental.ui.on.first.startup": "true",
     "experimental.ui.used.version": "261.27258.51",
     "experimentalFeature.terminal.shell.command.handling": "false",
-    "fileTypeChangedCounter": "10",
+    "fileTypeChangedCounter": "12",
     "fontSizeToResetConsole": "13.0",
     "fontSizeToResetEditor": "13.0",
     "full.line.logs.sending.asked": "true",

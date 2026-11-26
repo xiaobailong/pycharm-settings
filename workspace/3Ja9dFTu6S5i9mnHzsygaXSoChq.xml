@@ -7,39 +7,25 @@
     </option>
   </component>
   <component name="FileEditorManager">
-    <leaf ideFingerprint="2wl3ricc1ihql" SIDE_TABS_SIZE_LIMIT_KEY="-1">
-      <file current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/data_lineage/offline_table_verification.py" file-id="11365" managing-fs="1788424145818">
-          <provider editor-type-id="text-editor" selected="true">
-            <state relative-caret-position="61">
-              <caret line="150" column="18" lean-forward="true" selection-start-line="150" selection-start-column="18" selection-end-line="150" selection-end-column="18" />
-              <folding>
-                <element signature="e#0#9#0" expanded="true" />
-              </folding>
-            </state>
-          </provider>
-        </entry>
-        <tab><![CDATA[{"tabTitle":"offline_table_verification.py","foregroundColor":-3025959,"textAttributes":{"name":"a"},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,-105,1,10,48,105,99,111,110,115,47,99,111,109,47,106,101,116,98,114,97,105,110,115,47,112,121,116,104,111,110,47,112,97,114,115,101,114,47,112,121,116,104,111,110,70,105,108,101,46,115,118,103,18,50,105,99,111,110,115,47,99,111,109,47,106,101,116,98,114,97,105,110,115,47,112,121,116,104,111,110,47,112,97,114,115,101,114,47,101,120,112,117,105,47,112,121,116,104,111,110,46,115,118,103,26,10,80,121,116,104,111,110,67,111,114,101,34,22,105,110,116,101,108,108,105,106,46,112,121,116,104,111,110,46,112,97,114,115,101,114,40,-53,-109,-42,-7,-8,-1,-1,-1,-1,1,48,0]}]]></tab>
-      </file>
-    </leaf>
+    <leaf ideFingerprint="2mxkmqme382zr" SIDE_TABS_SIZE_LIMIT_KEY="-1" />
   </component>
-  <component name="FileTypeUsageLocalSummary"><![CDATA[{
-  "data": {
-    "Python": {
-      "usageCount": 2,
-      "lastUsed": 1789890091316
+  <component name="FileTypeUsageLocalSummary">{
+  &quot;data&quot;: {
+    &quot;Python&quot;: {
+      &quot;usageCount&quot;: 4,
+      &quot;lastUsed&quot;: 1795091390349
     },
-    "DIFF": {
-      "usageCount": 6,
-      "lastUsed": 1789890400205
+    &quot;DIFF&quot;: {
+      &quot;usageCount&quot;: 6,
+      &quot;lastUsed&quot;: 1789890400205
     }
   }
-}]]></component>
-  <component name="IdeDocumentHistory"><![CDATA[{
-  "changedPaths": [
-    "D:/WorkSpace/PythonProject/data_lineage/offline_table_verification.py"
+}</component>
+  <component name="IdeDocumentHistory">{
+  &quot;changedPaths&quot;: [
+    &quot;D:/WorkSpace/PythonProject/data_lineage/offline_table_verification.py&quot;
   ]
-}]]></component>
+}</component>
   <component name="IgnoredFileRootStore">
     <option name="generatedRoots">
       <set>
@@ -49,7 +35,7 @@
   </component>
   <component name="LanguageUsageStatistics">
     <language id="Python">
-      <summary usageCount="2" lastUsage="1789890091320" />
+      <summary usageCount="4" lastUsage="1795091390351" />
     </language>
   </component>
   <component name="ProjectRoots">
@@ -64,11 +50,6 @@
             <path>
               <item name="PythonProject" type="b2602c69:ProjectViewProjectNode" />
               <item name="dir{file://D:/WorkSpace/PythonProject}" type="462c0819:PsiDirectoryNode" />
-            </path>
-            <path>
-              <item name="PythonProject" type="b2602c69:ProjectViewProjectNode" />
-              <item name="dir{file://D:/WorkSpace/PythonProject}" type="462c0819:PsiDirectoryNode" />
-              <item name="dir{file://D:/WorkSpace/PythonProject/data_lineage}" type="462c0819:PsiDirectoryNode" />
             </path>
           </expand>
           <select />
@@ -92,69 +73,6 @@
                 </attributes>
                 <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text="data_lineage" />
                 <item name="dir{file://D:/WorkSpace/PythonProject/data_lineage}" type="462c0819:PsiDirectoryNode" />
-                <presentation>
-                  <attributes>
-                    <map>
-                      <entry key="filePath" value="$PROJECT_DIR$/data_lineage/api_dep" />
-                    </map>
-                  </attributes>
-                  <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text="api_dep" />
-                  <item name="dir{file://D:/WorkSpace/PythonProject/data_lineage/api_dep}" type="462c0819:PsiDirectoryNode" />
-                </presentation>
-                <presentation>
-                  <attributes>
-                    <map>
-                      <entry key="filePath" value="$PROJECT_DIR$/data_lineage/api_file" />
-                    </map>
-                  </attributes>
-                  <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text="api_file" />
-                  <item name="dir{file://D:/WorkSpace/PythonProject/data_lineage/api_file}" type="462c0819:PsiDirectoryNode" />
-                </presentation>
-                <presentation>
-                  <attributes>
-                    <map>
-                      <entry key="filePath" value="$PROJECT_DIR$/data_lineage/api_list" />
-                    </map>
-                  </attributes>
-                  <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text="api_list" />
-                  <item name="dir{file://D:/WorkSpace/PythonProject/data_lineage/api_list}" type="462c0819:PsiDirectoryNode" />
-                </presentation>
-                <presentation>
-                  <attributes>
-                    <map>
-                      <entry key="filePath" value="$PROJECT_DIR$/data_lineage/offline_table_verification.py" />
-                    </map>
-                  </attributes>
-                  <data iconModule="intellij.python.parser" iconPath="icons/com/jetbrains/python/parser/expui/python.svg" iconPlugin="PythonCore" isLeaf="true" text="offline_table_verification.py" />
-                  <item name="offline_table_verification.py" type="ab9368bb:PsiFileNode" />
-                </presentation>
-                <presentation>
-                  <attributes>
-                    <map>
-                      <entry key="filePath" value="$PROJECT_DIR$/data_lineage/read_sql_files.py" />
-                    </map>
-                  </attributes>
-                  <data iconModule="intellij.python.parser" iconPath="icons/com/jetbrains/python/parser/expui/python.svg" iconPlugin="PythonCore" isLeaf="true" text="read_sql_files.py" />
-                  <item name="read_sql_files.py" type="ab9368bb:PsiFileNode" />
-                </presentation>
-                <presentation>
-                  <attributes>
-                    <map>
-                      <entry key="filePath" value="$PROJECT_DIR$/data_lineage/~$表使用情况校验结果.xlsx" />
-                    </map>
-                  </attributes>
-                  <data iconPath="expui/nodes/dataTables.svg" iconPlugin="com.intellij" isLeaf="true" text="~$表使用情况校验结果.xlsx" />
-                  <item name="~$表使用情况校验结果.xlsx" type="ab9368bb:PsiFileNode" />
-                </presentation>
-                <presentation>
-                  <attributes>
-                    <map>
-                      <entry key="filePath" value="$PROJECT_DIR$/data_lineage/表使用情况校验结果.xlsx" />
-                    </map>
-                  </attributes>
-                  <data iconPath="expui/nodes/dataTables.svg" iconPlugin="com.intellij" isLeaf="true" text="表使用情况校验结果.xlsx" />
-                  <item name="表使用情况校验结果.xlsx" type="ab9368bb:PsiFileNode" />
-                </presentation>
               </presentation>
               <presentation>
                 <attributes>
@@ -252,6 +170,7 @@
         </subPane>
       </pane>
       <pane id="Scope" />
+      <pane id="Scope" />
     </panes>
   </component>
   <component name="ToolWindowManager">
@@ -263,18 +182,18 @@
       <window_info anchor="bottom" id="Problems" order="1" />
       <window_info anchor="bottom" id="Problems View" order="2" />
       <window_info anchor="bottom" id="Terminal" order="3" />
-      <window_info anchor="bottom" id="Services" order="4" />
+      <window_info anchor="bottom" id="Services" order="4" show_stripe_button="false" />
       <window_info anchor="bottom" id="Python Packages" order="5" weight="0.1" />
       <window_info anchor="bottom" id="Python Console" order="6" weight="0.1" />
       <window_info anchor="bottom" id="Run" order="7" show_stripe_button="false" weight="0.33001173" />
       <window_info anchor="right" content_ui="combo" id="Notifications" order="0" weight="0.25" />
-      <window_info anchor="right" id="AIAssistant" order="1" weight="0.25" />
+      <window_info anchor="right" id="AIAssistant" order="1" show_stripe_button="false" weight="0.25" />
       <window_info anchor="right" id="Database" order="2" weight="0.25" />
       <window_info anchor="right" id="Gradle" order="3" weight="0.25" />
       <window_info anchor="right" id="Maven" order="4" weight="0.25" />
       <window_info anchor="right" id="Plots" order="5" weight="0.1" />
-      <window_info anchor="right" id="Trae AI" order="6" weight="0.4576683" />
-      <window_info anchor="right" id="Cline" order="7" side_tool="true" />
+      <window_info anchor="right" id="Cline" order="6" />
+      <window_info anchor="right" id="Trae AI" order="7" weight="0.4576683" />
       <unified_weights bottom="0.33001173" left="0.2793199" right="0.4576683" />
     </layoutV2>
     <recentWindows>
@@ -284,6 +203,10 @@
     </recentWindows>
   </component>
   <component name="WindowStateProjectService">
+    <state x="313" y="122" key="#com.intellij.openapi.updateSettings.impl.PluginUpdateInfoDialog" timestamp="1795091439459">
+      <screen x="0" y="0" width="1440" height="852" />
+    </state>
+    <state x="313" y="122" key="#com.intellij.openapi.updateSettings.impl.PluginUpdateInfoDialog/0.0.1440.852/-1920.500.1920.1032@0.0.1440.852" timestamp="1795091439459" />
     <state width="1359" height="234" key="GridCell.Tab.0.bottom" timestamp="1789890340684">
       <screen x="0" y="0" width="1440" height="852" />
     </state>
@@ -300,12 +223,16 @@
       <screen x="0" y="0" width="1440" height="852" />
     </state>
     <state width="1359" height="234" key="GridCell.Tab.0.right/0.0.1440.852/-1920.500.1920.1032@0.0.1440.852" timestamp="1789890340684" />
+    <state x="1128" y="682" width="300" height="139" key="ProcessPopupWindow" timestamp="1795093337064">
+      <screen x="0" y="0" width="1440" height="852" />
+    </state>
+    <state x="1128" y="682" width="300" height="139" key="ProcessPopupWindow/0.0.1440.852/-1920.500.1920.1032@0.0.1440.852" timestamp="1795093337064" />
   </component>
   <component name="editorHistoryManager">
     <entry file="file://$PROJECT_DIR$/data_lineage/offline_table_verification.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="61">
-          <caret line="150" column="18" lean-forward="true" selection-start-line="150" selection-start-column="18" selection-end-line="150" selection-end-column="18" />
+        <state relative-caret-position="254">
+          <caret line="157" column="26" lean-forward="true" selection-start-line="157" selection-start-column="26" selection-end-line="157" selection-end-column="26" />
           <folding>
             <element signature="e#0#9#0" expanded="true" />
           </folding>
